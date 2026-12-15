@@ -1440,3 +1440,15 @@ button.recit-arrow:hover .ra-par, button.recit-arrow:focus-visible .ra-par { dis
 }
 .toolbox-link:hover, .toolbox-link:focus-visible { opacity: 1; border-color: currentColor; }
 @media (max-width: 560px) { .toolbox-link span { display: none; } .toolbox-link { padding: 8px; } }
+
+/* Téléphone : une ligne « Étape n sur 8 · nom » et des points de progression, au lieu des 8 pastilles */
+.step-compact { display: none; }
+@media (max-width: 680px) {
+  .stepper > li:not(.step-compact) { display: none; }
+  .step-compact { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; width: 100%; font-size: 14px; color: var(--muted); }
+  .step-compact b { color: var(--fg); font-weight: 600; }
+  .sc-dots { display: inline-flex; gap: 5px; }
+  .sc-dots i { width: 8px; height: 8px; border-radius: 50%; background: var(--line); }
+  .sc-dots i.done { background: color-mix(in srgb, var(--accent) 45%, var(--line)); }
+  .sc-dots i.now { background: var(--accent); width: 18px; border-radius: 999px; }
+}

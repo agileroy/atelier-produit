@@ -470,7 +470,14 @@ function stepRevealed(id) {
 function renderStepper() {
   $('#stepper').innerHTML = STEPS.map((s, i) => `<li><button type="button" data-go="${s.id}" ${s.id === state.step ? 'aria-current="step"' : ''} ${HOST ? '' : 'disabled'}>
       <span class="step-n">${state.visited.includes(s.id) && s.id !== state.step ? ICONS.check : i + 1}</span><span class="step-label">${esc(stepRevealed(s.id) ? s.label : `Étape ${i + 1}`)}</span>
-    </button></li>`).join('');
+    </button></li>`).join('') + compactStep();
+}
+
+/** Sur téléphone : « Étape 3 sur 8 · Story mapping » et des points de progression, sans nommer les étapes à venir. */
+function compactStep() {
+  const i = STEPS.findIndex((s) => s.id === state.step);
+  const dots = STEPS.map((s, k) => `<i class="${k < i ? 'done' : k === i ? 'now' : ''}"></i>`).join('');
+  return `<li class="step-compact"><span class="sc-text">Étape ${i + 1} sur ${STEPS.length} · <b>${esc(STEPS[i].label)}</b></span><span class="sc-dots" aria-hidden="true">${dots}</span></li>`;
 }
 
 $('#stepper').addEventListener('click', (e) => {
