@@ -10,9 +10,7 @@
     // Thème appliqué avant l'affichage : choix mémorisé (partagé avec la boîte à outils), sinon réglage du système.
     try { var th = localStorage.getItem('theme'); if (th === 'light' || th === 'dark') document.documentElement.dataset.theme = th; } catch (e) {}
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Caveat:wght@500;600&display=swap">
+  <link rel="stylesheet" href="fonts/fonts.css">
   <link rel="stylesheet" href="app.css?v=__VERSION__">
   <script src="vendor/qrcode-generator-1.4.4.js?v=__VERSION__" defer></script>
   <script type="module" src="js/app.js?v=__VERSION__"></script>
