@@ -1431,3 +1431,12 @@ button.recit-arrow:hover .ra-par, button.recit-arrow:focus-visible .ra-par { dis
 .merci-export .export-actions .btn { justify-self: auto; }
 .print-report .pr-quiz { break-inside: avoid; margin: 10px 0 14px; }
 .print-report .pr-quiz ul { list-style: none; padding-left: 0; margin: 4px 0; }
+
+/* Lien vers la boîte à outils, dans l'en-tête de chaque outil */
+.toolbox-link {
+  display: inline-flex; align-items: center; gap: 6px; flex: none;
+  padding: 6px 10px; border: 1px solid transparent; border-radius: 999px;
+  color: inherit; font-size: 14px; font-weight: 600; text-decoration: none; opacity: .8;
+}
+.toolbox-link:hover, .toolbox-link:focus-visible { opacity: 1; border-color: currentColor; }
+@media (max-width: 560px) { .toolbox-link span { display: none; } .toolbox-link { padding: 8px; } }
