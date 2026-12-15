@@ -918,6 +918,7 @@ function viewWelcome() {
       <p class="kicker">Bienvenue</p>
       <h1 tabindex="-1">Atelier Produit</h1>
       <p class="lede">Découvrir quelques techniques produit en les pratiquant, en équipe, sur un même cas fil rouge.</p>
+      ${HOST ? '<p class="welcome-tuto"><button type="button" class="tuto-btn" data-tuto="video/tuto" data-title="Tuto · Atelier Produit" data-duration="1 min 35">Voir le tuto vidéo</button></p>' : ''}
     </div>
     ${welcomeArt()}
   </header>

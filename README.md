@@ -42,6 +42,10 @@ Comme pour les autres outils, un projet Firebase dédié :
 - Le tableau de l'animateur reste dans son navigateur (localStorage) ; rien ne part sans le bouton Téléphones.
 - Séance téléphones : seuls les post-its envoyés vont dans Firebase. Les règles garantissent que chacun n'écrit que ses propres post-its, une seule fois, pendant l'étape en cours d'une séance ouverte ; qu'un participant ne lit que les siens ; que seuls les navigateurs qui présentent la clé de la séance (l'animateur) les lisent tous.
 
+## Tuto vidéo
+
+Un tuto de 1 min 35 (bouton « Voir le tuto vidéo » sur l'accueil) montre comment animer l'atelier : le cadre et le double diamant, les fiches, la pratique sur le cas fil rouge, l'envoi d'idées depuis les téléphones, le débrief et la trace finale. Fichiers : `site/video/tuto.mp4`, aperçu `.jpg`, sous-titres `.vtt` ; composant `site/js/tuto-video.js` (rien n'est chargé avant le clic).
+
 ## Architecture
 
 Site statique (HTML/CSS/JavaScript, sans build) publié sur GitHub Pages.
